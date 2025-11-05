@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://bulectulupeu0"]
+
+[ext_resource type="Script" uid="uid://b16b3yjl5gdoh" path="res://scripts/midi_controller.gd" id="1_x581d"]
+[ext_resource type="Script" uid="uid://cbe7tdwuitihh" path="res://scripts/midi_websocket.gd" id="2_bg4s2"]
+[ext_resource type="Script" uid="uid://c38owe5p4stot" path="res://scripts/midi_processor.gd" id="3_xklmr"]
+
+[node name="Midi" type="Node"]
+
+[node name="Midi Controller" type="Node2D" parent="."]
+script = ExtResource("1_x581d")
+metadata/_edit_lock_ = true
+
+[node name="Midi WebSocket" type="Node" parent="."]
+script = ExtResource("2_bg4s2")
+
+[node name="Midi Processor" type="Node" parent="."]
+script = ExtResource("3_xklmr")
